@@ -1,0 +1,115 @@
+*{
+    margin: 0; padding: 0;
+    box-sizing: border-box;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    outline: none; border: none;
+    text-decoration: none;
+    text-transform: capitalize;
+}
+
+header{
+    position: fixed;
+    top: 0; left: 0; right: 0;
+    background: #fff;
+    padding: 1.5rem 9%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    z-index: 1000;
+    box-shadow: 0 .5rem 1rem rgba(0, 0, 0, .1);
+}
+
+header .logo{
+    font-size: 40px;
+    color: #333;
+    font-weight: bolder;
+    cursor: default;
+}
+
+header .navbar a{
+    font-size: 16px;
+    padding: 0 15px;
+    color: #666;
+}
+
+header .navbar a:hover{
+    text-decoration-color: rgb(68, 113, 203);
+    text-decoration: underline;
+    text-underline-offset: 1rem;
+    transition: .5s;
+}
+
+header .logo span{
+    color: rgb(60, 77, 221);
+}
+
+.About{
+    margin-top: 10rem;
+}
+
+section {
+    padding: 40px 30px;
+    max-width: 90%;
+    margin: auto;
+    background-color: #fff;
+    margin-bottom: 40px;
+    border-radius: 8px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+    margin-top: 6rem;
+    scroll-margin-top: 100px;
+}
+
+section h1 {
+    margin-bottom: 20px;
+    color: #222;
+}
+
+.Projects{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.Projects div{
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+}
+
+.Projects img{
+    width: 550px;
+    height: 260px;
+    border-radius: 6px;
+}
+
+.Contact .box{
+    padding: 1rem;
+    font-size: 1.3rem;
+    color: #333;
+    text-transform: none;
+    border: .1rem solid rgba(0,0,0,.1);
+    border-radius: .5rem;
+    margin: 1rem 0;
+    width: 70%;
+}
+
+.Contact .button{
+    display: inline-block;
+    margin-top: 1.5rem;
+    border-radius: 3rem;
+    background: rgb(180, 129, 232);
+    color: #fff;
+    padding: .7rem 2rem;
+    cursor: pointer;
+    font-size: 1.3rem;
+}
+
+footer p{
+    text-align: center;
+    padding: 2rem;
+    margin-top: 3rem;
+    padding-top: 2.5rem;
+    font-size: 1rem;
+    color: #333;
+    border-top: .1rem solid rgba(0,0,0,.1);
+}
